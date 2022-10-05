@@ -1,4 +1,4 @@
-## ERD
+## ERD 란?
 - 구조화된 를 저장하기 위한 데이터 설계도.
 - 개체-관계 모델링(Entity-Relationship Modelling, ERM) 프로세스의 산출물을 가리켜 개체-관계 다이어그램(Entity-Relationship Diagram)
 - ![DB ERD](https://wiki.accesstomemory.org/images/thumb/e/e6/Atom-ERD-2020-01-24-qa2.6.png/1200px-Atom-ERD-2020-01-24-qa2.6.png)
