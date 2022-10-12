@@ -22,7 +22,7 @@
 ## 테이블 간 연결
 - 크로우즈 풋/크로우즈 핏(Crow's Foot) 노테이션에서는, 엔티티 사이의 관계를 기본적으로 엔티티를 연결하는 선
 - 기호들 : "고리"(ring)은 "0", "실선"(dash)은 "1", "까마귀 발"(crow's foot)은 "다수".
-- 기호들은 네 가지 조합 가능 : 고리와 실선 → 0 혹은 1, 실선과 실선 → 정확히 1, 고리와 까마귀 발 → 0개 이상, 실선과 까마귀 발 → 1개 이상
+- ![표현법](https://velog.velcdn.com/images%2Frimi0108%2Fpost%2Fb3d16724-1b88-4a4a-aa52-55c9c68914c6%2Fimage.png)
 ### 일반 연결
 - 적용 업무 : 일반(정규화) 상황
 - ![ERD](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/ERD-artist-performs-song.svg/370px-ERD-artist-performs-song.svg.png)
@@ -31,9 +31,10 @@
 - 적용 업무 : [조직도](https://www.klac.or.kr/images/organization_img_202202.jpg), [BOM(Bill of Material, 자재명세서)](https://mecaluxcom.cdnwm.com/blog/img/bom-bill-of-materials-bicycle.1.0.jpg), 다중 게시판, 메뉴(대/중/소) 등
 - ![ERD](https://bookshelf.erwin.com/bookshelf/public_html/2021R1/Content/Resources/Images/3769.gif)
 
-### 특이 연결
+### 연결 없음
 - 적용 업무 : 공통 코드
-- 독립 Table 작성 : 데이터 사용되는 공통 코드 모음.
+- ![](https://t1.daumcdn.net/cfile/tistory/2419B348520CD69330)
+- [적용 이전](https://t1.daumcdn.net/cfile/tistory/24311034520CD86E2F) -> [적용 이후](https://t1.daumcdn.net/cfile/tistory/210C1B33520CDA3A08)
 
 ## 작성 툴
 - refer : https://ko.wikipedia.org/wiki/%EA%B0%9C%EC%B2%B4-%EA%B4%80%EA%B3%84_%EB%AA%A8%EB%8D%B8
