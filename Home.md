@@ -19,11 +19,21 @@
 - 하나의 열엔 대표값이 있게 하기
 - 대표값은 숫자나 문자 합성으로 하기
 
-### 테이블 간 연결
+## 테이블 간 연결
 - 크로우즈 풋/크로우즈 핏(Crow's Foot) 노테이션에서는, 엔티티 사이의 관계를 기본적으로 엔티티를 연결하는 선
 - 기호들 : "고리"(ring)은 "0", "실선"(dash)은 "1", "까마귀 발"(crow's foot)은 "다수".
 - 기호들은 네 가지 조합 가능 : 고리와 실선 → 0 혹은 1, 실선과 실선 → 정확히 1, 고리와 까마귀 발 → 0개 이상, 실선과 까마귀 발 → 1개 이상
-- ![조합](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/ERD-artist-performs-song.svg/370px-ERD-artist-performs-song.svg.png)
+### 일반 연결
+- 적용 업무 : 일반(정규화) 상황
+- ![ERD](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/ERD-artist-performs-song.svg/370px-ERD-artist-performs-song.svg.png)
+
+### 자기 참조 연결(Recursive Relationships)
+- 적용 업무 : [조직도](https://www.klac.or.kr/images/organization_img_202202.jpg), [BOM(Bill of Material, 자재명세서)](https://mecaluxcom.cdnwm.com/blog/img/bom-bill-of-materials-bicycle.1.0.jpg), 다중 게시판, 메뉴(대/중/소) 등
+- ![ERD](https://bookshelf.erwin.com/bookshelf/public_html/2021R1/Content/Resources/Images/3769.gif)
+
+### 특이 연결
+- 적용 업무 : 공통 코드
+- 독립 Table 작성 : 데이터 사용되는 공통 코드 모음.
 
 ## 작성 툴
 - refer : https://ko.wikipedia.org/wiki/%EA%B0%9C%EC%B2%B4-%EA%B4%80%EA%B3%84_%EB%AA%A8%EB%8D%B8
