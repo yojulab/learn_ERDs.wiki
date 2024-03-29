@@ -42,5 +42,4 @@
 - [적용 이전](https://t1.daumcdn.net/cfile/tistory/24311034520CD86E2F) -> [적용 이후](https://t1.daumcdn.net/cfile/tistory/210C1B33520CDA3A08)
 
 ## 작성 툴
-- refer : https://ko.wikipedia.org/wiki/%EA%B0%9C%EC%B2%B4-%EA%B4%80%EA%B3%84_%EB%AA%A8%EB%8D%B8
-- [VSCode - vuerd](https://github.com/yojulab/learn_tools/wiki/Integrated-Development-Environment#erd-vuerd)
+- refer : [개체-관계 모델](https://ko.wikipedia.org/wiki/%EA%B0%9C%EC%B2%B4-%EA%B4%80%EA%B3%84_%EB%AA%A8%EB%8D%B8)
