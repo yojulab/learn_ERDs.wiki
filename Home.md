@@ -37,8 +37,8 @@
 
 ![ERD](https://bookshelf.erwin.com/bookshelf/public_html/2021R1/Content/Resources/Images/3769.gif)
 
-### 연결 없음
-- 적용 업무 : 공통 코드
+### 공통 코드
+- 적용 업무 : 연결 없음 
 
 ![](https://t1.daumcdn.net/cfile/tistory/2419B348520CD69330)
 - [적용 이전](https://t1.daumcdn.net/cfile/tistory/24311034520CD86E2F) -> [적용 이후](https://t1.daumcdn.net/cfile/tistory/210C1B33520CDA3A08)
